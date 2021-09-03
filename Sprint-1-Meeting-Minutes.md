@@ -1,5 +1,78 @@
 # Sprint Planning
 
+## With the Tutor
+
+_18 August 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+* None
+
+Platform: Android Studios, React native, Flutter (The latter two can build both Android and iOS).
+
+Take 5-6 user stories and implement it in a mobile app (Same order as first semester).
+
+Have a side drawer or bottom tab navigator. (So navigation is done with a side bar or at the bottom of the app). Rylan thinks bottom tab navigator is clearer but it’s up to us.
+
+SQL (Relation database) vs Firebase (Key based database).
+
+The more we keep the same from the first semester, the less we will need to do assuming out backend was well written from the first semester.
+
+With code-coverage only cover code we wrote ourselves.
+
+User Stories:
+
+**Registration**
+**Login**
+**3-4 other user stories**
+
+I assume for these User Stories Rylan wants us to do "Major" user stories and not just a user story so your name shows up when you log in.
+
+## Planning without the tutor.
+
+_19 August 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+* None
+
+Platform: Decided on Flutter.
+
+Setup GitHub.
+
+Choose user stories for our Taiga:
+
+* Login
+* Registration
+* Homepage
+* Categories on the Home Page
+* Navigation Bar
+* Logout
+
+Need to keep software architecture in mind for this Sprint since our old diagrams will need updates.
+
 # Scrum backlog refinement
 
 # Sprint Review

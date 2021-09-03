@@ -1,7 +1,5 @@
 # Sprint Planning
 
-## With the Tutor
-
 _18 August 2021_
 
 **Members present:**
@@ -39,7 +37,7 @@ User Stories:
 
 I assume for these User Stories Rylan wants us to do "Major" user stories and not just a user story so your name shows up when you log in.
 
-## Planning without the tutor.
+# Scrum backlog refinement
 
 _19 August 2021_
 
@@ -60,9 +58,9 @@ _19 August 2021_
 
 Platform: Decided on Flutter.
 
-Setup GitHub.
+We setup our GitHub.
 
-Choose user stories for our Taiga:
+We chose the following user stories for our Taiga:
 
 * Login
 * Registration
@@ -73,7 +71,7 @@ Choose user stories for our Taiga:
 
 Need to keep software architecture in mind for this Sprint since our old diagrams will need updates.
 
-# Scrum backlog refinement
+We will add the majority of user stories from last semester to our backlog (assuming they make sense to be in the backlog) and slowly throughout the sprints take all the user stories from our backlog and start working on them until our app is as complete as the website.
 
 # Sprint Review
 

@@ -23,7 +23,7 @@ _23 August 2021_
 
 **Members missing:**
 
-None
+* None
 
 We all got together and had Yaakov launch flutter so we can try and make a screen together as well as help each other become more familiar with flutter.
 
@@ -48,7 +48,7 @@ _25 August 2021_
 
 **Members missing:**
 
-None
+* None
 
 We started making our login screen together on flutter so that everyone can get a feel for flutter and creating apps and GUI on it
 

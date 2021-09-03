@@ -7,3 +7,99 @@
 # Sprint Retrospective
 
 # Daily Scrums
+
+_23 August 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+None
+
+We all got together and had Yaakov launch flutter so we can try and make a screen together as well as help each other become more familiar with flutter.
+
+We were having some issues with Flutter not working as expected.
+
+It was suggested we all spend today trying to get flutter/dart setup and coming back tomorrow for another meeting with everything setup, as well as anyone having problems setting up can ask others for help.
+
+Tomorrow we want to do the home screen together (Setting it up the graphics).
+
+***
+
+_25 August 2021_
+
+* Shlomo Brill
+* Moshe Brill
+* Sithole Tawanda
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+None
+
+We started making our login screen together on flutter so that everyone can get a feel for flutter and creating apps and GUI on it
+
+We decided we want to split up and have different groups of people work on different parts of the program (Specifically functionality) and then we'll worry about the aesthetic of the program later
+
+We have six user stories
+
+* Home Page: William + Tawanda + Shan
+* Registration: Moshe + Matthew
+* Login: Moshe + Matthew
+* User Page - Personal Information: Anri
+* Nagivation Bar: William + Tawanda + Shan
+* User Page - Logout: William + Tawanda + Shan
+
+As well as
+
+* The Database: Shlomo + Yaakov
+* Proof of Meetings: Shan
+* Software Architecture + Design: Tawanda
+
+There are also some other aspects to the project that can be worked on at a later date or is considered finished
+
+* Taiga
+* Travis CI + Code Coverage: Later Date
+
+***
+
+_30 August 2021_
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+* Sithole Tawanda
+
+Yaakov and Shlomo made the database and set it up and managed to create a connection with the database and flutter, so now they are just waiting for the rest of out flutter project to connect the database with our flutter project.
+
+The login/registration pages are nearly done, the button presses on those pages just aren't working currently
+
+Our goal for this week is while we continue working on the main user stories we want to couple up the flutter project with the database as well as work on testing and setting up Travis CI on GitHub.
+
+We have also set up a meeting for 31 August to work on the testing and explain to everyone who hasn't done testing before how we implemented it during our last project.
+
+***
+
+_31 August 2021_
+
+We had a meeting to discuss unit testing and everyone who hasn't done testing before or was unsure about how it works was given an explanation on how we did our unit testing during the last semester so we can try and have each person implement testing on their on code after they finish writing it.

@@ -75,6 +75,26 @@ We will add the majority of user stories from last semester to our backlog (assu
 
 # Sprint Review
 
+_6 September 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Anri Pienaar
+* Matthew Dacre
+
+**Members missing:**
+
+* Vusumzi Booi
+* Sithole Tawanda
+
+Rylan thinks it looks good so far, we want to make our error messages consistent and descriptive when incorrect details are entered or if users already exist
+
+Overall Rylan thinks our project looks good and doesn't really have anything to say about the project, so we'll meet up again for the planning of Sprint 2 in a few days.
+
 # Sprint Retrospective
 
 # Daily Scrums
@@ -174,3 +194,35 @@ We have also set up a meeting for 31 August to work on the testing and explain t
 _31 August 2021_
 
 We had a meeting to discuss unit testing and everyone who hasn't done testing before or was unsure about how it works was given an explanation on how we did our unit testing during the last semester so we can try and have each person implement testing on their on code after they finish writing it.
+
+***
+
+_5 September 2021_
+
+A few of the members met up to work together and discuss parts of the project like setting up the login/registration page with the database.
+
+***
+
+_6 September 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Anri Pienaar
+* Matthew Dacre
+* Vusumzi Booi
+
+**Members missing:**
+
+* Sithole Tawanda
+
+Need to remember to do our documents: Design View, Requirements analysis/software architecture and design.
+
+Need to do testing and figure out how to do it on flutter.
+
+After this meeting we'll have a Sprint Review with our Client
+
+All of our user stories for this  Sprint is complete.

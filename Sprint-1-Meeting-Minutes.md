@@ -97,6 +97,28 @@ Overall Rylan thinks our project looks good and doesn't really have anything to 
 
 # Sprint Retrospective
 
+_9 September 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Anri Pienaar
+* Matthew Dacre
+* Sithole Tawanda
+
+**Members missing:**
+
+* Vusumzi Booi
+
+The teamwork amongst members was really good, meeting together consistently helped a lot with speeding up the work process and we can improve it by taking it even further, like more members getting together on a regular basis and working together.
+
+The sprint overall went really well, but we feel like we left the testing for too late into the sprint and next sprint we want to work on the testing earlier into the next sprint.
+
+We feel like if we meet more commonly simply to do work together we'd be more productive and especially want to start working earlier into the sprint so we can get more done earlier into the sprint and have less of a crunch near the end of it.
+
 # Daily Scrums
 
 _23 August 2021_
@@ -226,3 +248,33 @@ Need to do testing and figure out how to do it on flutter.
 After this meeting we'll have a Sprint Review with our Client
 
 All of our user stories for this  Sprint is complete.
+
+***
+
+_9 September 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Anri Pienaar
+* Matthew Dacre
+* Sithole Tawanda
+
+**Members missing:**
+
+* Vusumzi Booi
+
+This daily scrum's focus is on testing, we have some example tests that have been setup and we're trying to educate the rest of the members on how testing works so we can write tests for our own code.
+
+On your code import the global_test.dart as well as your codes test page (Like the login page you'll import the login_test.dart).
+
+On the testing page (Like the login testing page) you need to create an instance of the form you're testing and wrap it in a MediaQuery and MaterialApp.
+
+You await the tester.pumpWidget and then write your tests with expect and find (Find is quite versatile and can be used to test various things.
+
+If you do flutter test ./test it'll run all the test pages in the Globals_test.dart (Or if you only want to run one test page do .\test\Login_test.dart).
+
+We also want to setup our Codecov on GitHub tonight and link it with our Flutter.

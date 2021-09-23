@@ -1,0 +1,3 @@
+# A logged in user is able to have an overview of the variety of products from different categories
+There are five rows and each of them represents a different product category. In each row there are five horizontally scrollable product cards. Each card displays the product details describing the specific product with a see more button included. Once the button is clicked the user has an option to add to card after viewing a larger image of the product.
+To see more products from only one category, the user has the option to click the view more button under each row.

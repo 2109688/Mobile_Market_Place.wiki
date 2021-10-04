@@ -73,7 +73,26 @@ We created a new Categories Page and View Cart user story.
 
 # Sprint Review
 
+_27 September 2021_
 
+**Members present:**
+
+* Shlomo Brill
+* Moshe Brill
+* Shan O’Neil (minutes writer)
+* Yaakov Brill
+* Vusumzi Booi
+* Anri Pienaar
+* Matthew Dacre
+* Sithole Tawanda
+
+**Members missing:**
+
+* None
+
+We unfortunately weren't able to get a meeting with Rylan scheduled for our Sprint Review.
+
+The team overall felt like the product is looking great and was happy with how it looked so far and what we've done.
 
 # Sprint Retrospective
 

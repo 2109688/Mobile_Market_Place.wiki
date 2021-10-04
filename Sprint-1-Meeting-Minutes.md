@@ -251,7 +251,7 @@ All of our user stories for this  Sprint is complete.
 
 ***
 
-_9 September 2021_
+_8 September 2021_
 
 **Members present:**
 

@@ -2,6 +2,20 @@
 
 _13 October 2021_
 
+**Members present:**
+
+* Shlomo Brill
+* Yaakov Brill
+* Vusumzi Booi
+* Matthew Dacre
+* Sithole Tawanda
+* Moshe Brill
+* Anri Pienaar
+
+**Members missing:**
+
+* Shan O’Neil (minutes writer) [Loadshedding]
+
 We need to have multiple activity and state diagrams for every process in our system (Currently we don't have diagrams for every process in our system).
 
 We had some bugs in our cart page like totals not updating correctly or the total items not being counted correctly, so we need to fix that.
@@ -15,6 +29,20 @@ We also want to be able to download an invoice template for items purchased from
 # Scrum backlog refinement
 
 _13 October 2021_
+
+**Members present:**
+
+* Shlomo Brill
+* Yaakov Brill
+* Vusumzi Booi
+* Matthew Dacre
+* Sithole Tawanda
+* Moshe Brill
+* Anri Pienaar
+
+**Members missing:**
+
+* Shan O’Neil (minutes writer) [Loadshedding]
 
 We moved all the user stories from our backlog into sprint 4 to finish off our app completely for the last sprint.
 

@@ -58,7 +58,17 @@ The Storage layer has the classes that saves the user information, the list of p
 ![](https://github.com/2109688/Mobile_Market_Place/blob/83b2c1cc93a1985acaf4f2eac1ed27de4e54d54e/Process%20view%20(sequence%20diagram).png)
 
 # Process View (Activity Diagram)
-![](https://github.com/2109688/Mobile_Market_Place/blob/83b2c1cc93a1985acaf4f2eac1ed27de4e54d54e/Process%20view%20(activity).png)
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/create%20and%20login.png)
+
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/addToCart.png)
+
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/checkout.png)
+
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/wallet.png)
+
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/order%20hsitory.png)
+
+![](https://github.com/2109688/Mobile_Market_Place/blob/dba2733fcc1fcceedcd467f243b8287b6e73665b/Logout.png)
 
 # Development View (Component Diagram)
 ![](https://github.com/2109688/Mobile_Market_Place/blob/83b2c1cc93a1985acaf4f2eac1ed27de4e54d54e/development.png)
